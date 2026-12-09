@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document_no_proforma" inherit_id="account.report_invoice_document">
+        <xpath expr="//span[text()='PROFORMA']" position="replace"/>
+    </template>
+</odoo>
